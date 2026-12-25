@@ -1,18 +1,13 @@
 
-<!--
-  GitHub Profile README
-  Visual theme: Tokyo Night / futuristic
--->
-
 <p align="center">
   <img
-    src="https://github.com/jiaxiang-cheng/jiaxiang-cheng/blob/6aaf5a8392d3325e4910c606f9907a583eff85bc/24BB8633-7009-4696-9295-01ED0D49B2FC_1_201_a.jpeg?raw=true"
-    alt="Fujikawaguchiko, Yamanashi, Japan"
+    src="./DSC_8234.jpg"
+    alt="Huangling, Wuyuan, Jiangxi, China"
     width="100%"
   />
 </p>
 
-<p align="right"><sub>📍 Fujikawaguchiko, Yamanashi, Japan</sub></p>
+<p align="right"><sub>📍 Huangling, Wuyuan, Jiangxi, China · 中国江西婺源篁岭</sub></p>
 
 <h1 align="center">Jiaxiang Cheng</h1>
 
@@ -133,17 +128,11 @@ A selection of my work in machine learning, predictive modeling, and intelligent
 I'm always happy to connect with people interested in **data science, applied machine learning, risk analytics, and research-to-production applications**.
 
 <p align="center">
-  <a href="mailto:jiaxiang.cheng@outlook.com">
-    📧 Email
-  </a>
+  <a href="mailto:jiaxiang.cheng@outlook.com">📧 Email</a>
   &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/jiaxiang-cheng/">
-    💼 LinkedIn
-  </a>
+  <a href="https://www.linkedin.com/in/jiaxiang-cheng/">💼 LinkedIn</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/jiaxiang-cheng">
-    💻 GitHub
-  </a>
+  <a href="https://github.com/jiaxiang-cheng">💻 GitHub</a>
 </p>
 
 ---
